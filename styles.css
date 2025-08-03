@@ -1,0 +1,101 @@
+/* Google font is optional if you'd like to use */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap");
+
+body {
+  margin: 0;
+  background-color: #1c1c1e;
+  font-family: "Inter", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: linear-gradient(to bottom, #2c2c2e, #1c1c1e);
+  padding: 20px;
+  border-radius: 24px;
+  width: 260px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #ffffff;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.event-count {
+  background-color: #3a3a3c;
+  color: #c4c4c4;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.event {
+  background-color: #2c2c2e;
+  border-radius: 16px;
+  padding: 12px 14px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.event-active {
+  background: linear-gradient(to right, #a18aff, #7b5dfd);
+}
+
+.event-info h3 {
+  margin: 0;
+  color: white;
+  font-size: 14px;
+}
+
+.event-info p {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: #c4c4c4;
+}
+
+.avatars {
+  display: flex;
+  align-items: center;
+}
+
+.avatars img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid #1c1c1e;
+  margin-left: -8px;
+  z-index: 1;
+}
+
+.extra-count {
+  background-color: rgba(0, 0, 0, 0.3);
+  color: white;
+  font-size: 12px;
+  padding: 4px 6px;
+  border-radius: 12px;
+  margin-left: 6px;
+  z-index: 0;
+}
+
+.add-button {
+  margin-top: 14px;
+  width: 100%;
+  text-align: center;
+  font-size: 20px;
+  color: #a18aff;
+}
